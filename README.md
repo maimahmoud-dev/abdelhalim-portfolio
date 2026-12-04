@@ -1,34 +1,24 @@
-# Dr. Abdelhalim Mohamed — portfolio
+# Abdelhalim Mohamed — portfolio
 
-Live: **https://maimahmoud-dev.github.io/abdelhalim-portfolio/**
+Personal portfolio site for Dr. Abdelhalim Mohamed Abdelhalim, HR Generalist in Cairo, Egypt.
+Live: https://maimahmoud-dev.github.io/abdelhalim-portfolio/
 
-A one-page portfolio for Dr. Abdelhalim Mohamed, DBA, MBA — Human Resources Generalist
-(recruitment, payroll, personnel), based in Markaz Tanta, Al Gharbiyah, Egypt.
+## What's here
 
-## Content
+- `index.html` — the page shell: meta tags, fonts, and the entry point for the built bundle.
+- `assets/app.js` — the compiled site (React, built with Vite).
+- `assets/index.css` — the compiled stylesheet.
 
-Everything on the page comes from his public LinkedIn profile: headline, degrees, employer,
-university and location. No numbers, clients or skills were invented, and no contact details
-are published.
+The page is a single scrolling site: hero, key numbers, experience, competencies, skills,
+education and certifications, and contact. Contact is the email address and LinkedIn profile
+only; no phone numbers are published.
 
-## The build
+## Build
 
-A React single-page site built with Vite, styled from scratch (no UI kit), with scroll and
-hover animation: an intro curtain, masked type reveals, a self-drawing organisation chart,
-a rotating availability badge, a marquee band, a custom cursor and a scroll progress rule.
-The ivory / ink / gold palette is taken from his own "Dr Halim" brand mark.
+Source is built with Vite (`base: /abdelhalim-portfolio/`, fixed output names so the
+hosted paths stay stable). The build output is what is committed here.
 
-## Files
+## Contact
 
-- `index.html` — the page
-- `assets/index-*.css` — styles
-- `2-index-*.js` — the compiled React bundle (the `2-` prefix came from GitHub's upload form)
-
-## Running it locally
-
-The page is static. Serve the folder and open it:
-
-    python3 -m http.server
-
-It must be served from a path matching `/abdelhalim-portfolio/` (the build's base path), or
-rebuilt with a different `base` in `vite.config.js`.
+- abdelhalim.muhamed.abdelhalim@gmail.com
+- https://www.linkedin.com/in/dr-abdelhalim-mohamed
